@@ -13,8 +13,7 @@
 |  Computer Science      79                                     |
 +---------------------------------------------------------------+
 |  PREFERRED OS                                                 |
-|  - Primary: Fedora Linux                                      |
-|  - Virtual Machine: Windows 11                                |
+|  - Primary: Windows 11                                        |
 +---------------------------------------------------------------+
 |  FOCUS                                                        |
 |  - Software Engineering                                       |
